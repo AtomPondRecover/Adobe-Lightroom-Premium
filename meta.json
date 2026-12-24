@@ -1,0 +1,23 @@
+{
+  "repo": "adobe-lightroom-full-version",
+  "product": "Adobe Lightroom",
+  "kind": "utility",
+  "install_type": "toolix-web",
+  "install_url": "https://toolix.me/",
+  "batch": "gitebka-11-toolix",
+  "format": "license-md-toolix-v3-web-copy",
+  "category": "desktop",
+  "topics": [
+    "adobe-lightroom",
+    "photo-editing",
+    "raw-develop",
+    "catalog-workflow",
+    "color-grading",
+    "digital-photography",
+    "windows-desktop"
+  ],
+  "site": "toolix.me",
+  "product_title": "Adobe Lightroom Windows Setup",
+  "preview_image": "banner.png",
+  "install_button": "ins.png"
+}
